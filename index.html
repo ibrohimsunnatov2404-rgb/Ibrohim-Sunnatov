@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ibrohim Sunnatov — Frontend Developer</title>
+<meta name="description" content="Ibrohim Sunnatov — Toshkentlik frontend yo'nalishidagi o'quvchi. HTML, CSS va GitHub.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236c7cff'/%3E%3Ctext x='32' y='43' font-size='30' font-weight='800' text-anchor='middle' fill='white' font-family='sans-serif'%3EIS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#home" class="brand" aria-label="Ibrohim Sunnatov — bosh sahifa">
+    <svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
+      <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b7bff"/><stop offset="1" stop-color="#2fd4ff"/></linearGradient></defs>
+      <rect width="48" height="48" rx="14" fill="url(#lg)"/>
+      <path d="M17 13v22M17 13h-3M17 35h-3" stroke="#0a0f1d" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+      <path d="M33 18.5c-1.2-2-3-2.8-5-2.8-3 0-4.8 1.7-4.8 4 0 5.6 10 3.3 10 9.4 0 2.6-2.2 4.6-5.4 4.6-2.4 0-4.6-1-5.8-3" stroke="#0a0f1d" stroke-width="3.2" stroke-linecap="round" fill="none" transform="translate(1.5 0)"/>
+    </svg>
+    <span>Ibrohim Sunnatov</span>
+  </a>
+  <nav class="links" id="links">
+    <a href="#about">Men haqimda</a>
+    <a href="#skills">Ko'nikmalar</a>
+    <a href="#projects">Loyihalar</a>
+    <a href="#path">Yo'lim</a>
+    <a href="#contact">Aloqa</a>
+  </nav>
+  <div class="tools">
+    <button class="icon-btn" id="theme" aria-label="Rejimni almashtirish">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+    </button>
+    <button class="icon-btn burger" id="burger" aria-label="Menyu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="hello">Salom, men</p>
+      <h1>Ibrohim<br>Sunnatov</h1>
+      <p class="role">Frontend yo'nalishidagi dasturchi</p>
+      <p class="lead">Toshkentda yashayman, IT Time Academy'da frontend o'rganyapman. Toza kod va qulay, chiroyli veb-sahifalar yaratishni yaxshi ko'raman.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">Loyihalarimni ko'rish</a>
+        <a class="btn ghost" href="#contact">Bog'lanish</a>
+      </div>
+    </div>
+
+    <div class="code-card" aria-label="Men haqimda qisqacha">
+      <div class="code-top"><i></i><i></i><i></i><span>ibrohim.js</span></div>
+<pre><code id="typed" data-text="const ibrohim = {
+  ism: &quot;Ibrohim Sunnatov&quot;,
+  shahar: &quot;Toshkent&quot;,
+  tajriba: &quot;1 yil&quot;,
+  ko'nikma: [&quot;HTML&quot;, &quot;CSS&quot;, &quot;GitHub&quot;],
+  o'qiydi: &quot;IT Time Academy&quot;,
+  yo'nalish: &quot;Frontend&quot;,
+  holat: &quot;o'sishda 🚀&quot;
+};"></code><span class="caret"></span></pre>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap two">
+    <div>
+      <h2>Men haqimda</h2>
+      <p>Men Ibrohim Sunnatov. 2010-yil 18-dekabrda Toshkentda tug'ilganman. IT sohasida bir yildan beri o'qiyman va hozir IT Time Academy'da Frontend yo'nalishi bo'yicha bilim olyapman.</p>
+      <p>Maqsadim — zamonaviy, tez ishlaydigan va foydalanuvchiga qulay veb-saytlar yarata oladigan kuchli frontend dasturchi bo'lish.</p>
+    </div>
+    <ul class="facts">
+      <li><span>Tug'ilgan sana</span><b>18-dekabr, 2010</b></li>
+      <li><span>Manzil</span><b>Toshkent, O'zbekiston</b></li>
+      <li><span>Ta'lim</span><b>IT Time Academy</b></li>
+      <li><span>Yo'nalish</span><b>Frontend</b></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section alt" id="skills">
+  <div class="wrap">
+    <h2>Ko'nikmalarim</h2>
+    <div class="skills">
+      <article class="skill" style="--c:#ff6a3d">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 6l3.2 36L24 46l12.8-4L40 6z" fill="currentColor"/><path d="M16 17h16l-.6 6H20l.4 4.5 3.6 1 3.6-1 .3-3.5h4.6l-.6 8.2L24 34l-8-2.3z" fill="#fff"/></svg>
+        <h3>HTML</h3><p>Semantik va tushunarli sahifa tuzilmasi.</p>
+      </article>
+      <article class="skill" style="--c:#2d9cff">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 6l3.2 36L24 46l12.8-4L40 6z" fill="currentColor"/><path d="M16 17h16l-.4 4.5H20.8l.4 4.5h10.6l-.8 9-7 2-7-2-.4-5h4.4l.2 2.6 2.8.8 2.8-.8.3-3.6H17z" fill="#fff"/></svg>
+        <h3>CSS</h3><p>Chiroyli dizayn va moslashuvchan maket.</p>
+      </article>
+      <article class="skill" style="--c:#9a8cff">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4C13 4 4 13 4 24c0 8.8 5.7 16.2 13.6 18.8 1 .2 1.4-.4 1.4-1v-3.6c-5.5 1.2-6.7-2.6-6.7-2.6-.9-2.3-2.2-2.9-2.2-2.9-1.8-1.2.1-1.2.1-1.2 2 .1 3 2 3 2 1.8 3 4.7 2.1 5.8 1.6.2-1.3.7-2.1 1.3-2.6-4.4-.5-9-2.2-9-9.8 0-2.2.8-4 2-5.4-.2-.5-.9-2.6.2-5.3 0 0 1.7-.5 5.5 2a19 19 0 0110 0c3.8-2.5 5.5-2 5.5-2 1.1 2.7.4 4.8.2 5.3 1.3 1.4 2 3.2 2 5.4 0 7.6-4.6 9.3-9 9.8.7.6 1.4 1.8 1.4 3.7v5.5c0 .6.4 1.2 1.4 1C38.3 40.2 44 32.8 44 24 44 13 35 4 24 4z" fill="currentColor"/></svg>
+        <h3>GitHub</h3><p>Kodni saqlash va versiyalar bilan ishlash.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="wrap">
+    <h2>Loyihalarim</h2>
+    <div class="projects">
+      <article class="project">
+        <div class="thumb t1"><span>IS</span></div>
+        <h3>Shaxsiy portfolio</h3>
+        <p>Siz hozir ko'rib turgan sayt: HTML, CSS va JavaScript'da yozilgan.</p>
+        <div class="tags"><em>HTML</em><em>CSS</em><em>JavaScript</em></div>
+        <a href="#home" class="plink">Saytga qaytish</a>
+      </article>
+      <article class="project soon">
+        <div class="thumb t2"><span>+</span></div>
+        <h3>Keyingi loyiha</h3>
+        <p>Yangi loyiha ustida ishlayapman. Tez orada shu yerda paydo bo'ladi.</p>
+        <div class="tags"><em>HTML</em><em>CSS</em></div>
+        <span class="plink off">Tez orada</span>
+      </article>
+      <article class="project soon">
+        <div class="thumb t3"><span>+</span></div>
+        <h3>Keyingi loyiha</h3>
+        <p>O'rganganlarimni amalda sinab ko'radigan yana bir ish.</p>
+        <div class="tags"><em>HTML</em><em>CSS</em><em>GitHub</em></div>
+        <span class="plink off">Tez orada</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="path">
+  <div class="wrap two">
+    <div>
+      <h2>Yo'lim</h2>
+      <ol class="timeline">
+        <li>
+          <h3>IT sohasida o'qishni boshladim</h3>
+          <p>Bir yildan beri IT sohasini o'rganyapman: HTML, CSS va GitHub bilan ishlashni o'zlashtirdim.</p>
+        </li>
+        <li class="now">
+          <h3>IT Time Academy — Frontend yo'nalishi</h3>
+          <p>Hozirgi kunda shu yerda o'qiyman va har kuni yangi narsa o'rganaman.</p>
+        </li>
+      </ol>
+    </div>
+    <div class="stats">
+      <div><b data-count="1">0</b><span>yil IT sohasida</span></div>
+      <div><b data-count="3">0</b><span>asosiy ko'nikma</span></div>
+      <div><b data-count="1">0</b><span>tayyor loyiha</span></div>
+      <div><b>2010</b><span>tug'ilgan yil</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Bog'lanish</h2>
+      <p>Hamkorlik, maslahat yoki oddiy suhbat uchun yozing — albatta javob beraman.</p>
+    </div>
+    <div class="clinks">
+      <!-- Pastdagi "#" o'rniga o'z havolalaringizni qo'ying -->
+      <a href="#" target="_blank" rel="noopener"><b>Telegram</b><span>@sizning_username</span></a>
+      <a href="#" target="_blank" rel="noopener"><b>GitHub</b><span>github.com/sizning-username</span></a>
+      <div><b>Manzil</b><span>Toshkent, O'zbekiston</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap"><span>© <span id="year"></span> Ibrohim Sunnatov</span><a href="#home">Yuqoriga</a></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
